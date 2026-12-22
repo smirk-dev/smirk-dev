@@ -728,7 +728,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         width: 0px;
       }
       to {
-        width: 66.85714285714286px;
+        width: 66.74285714285715px;
       }
     }
     #Stars-rank-progress{
