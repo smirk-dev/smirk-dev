@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Suryansh&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1513, Total Commits  : 15012, Total PRs: 250, Total Issues: 59, Contributed to (last year): 24</desc>
+        <desc id="descId">Total Stars Earned: 1513, Total Commits  : 15053, Total PRs: 250, Total Issues: 59, Contributed to (last year): 25</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 15.29586431273164;
+        stroke-dashoffset: 15.295828792226605;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >15k</text>
+      >15.1k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >24</text>
+      >25</text>
     </g>
   </g>
     </svg>
