@@ -4,7 +4,7 @@
   "subtitle": "B.TECH CSE UPES · MINOR AI IIT ROPAR",
   "location": "NOIDA, IN · UTC+05:30",
   "links": [
-    { "id": "portfolio", "ref": "J1", "label": "PORTFOLIO", "href": "https://suryanshmishra.vercel.app" },
+    { "id": "portfolio", "ref": "J1", "label": "PORTFOLIO", "href": "https://suryanshmishra.com/" },
     { "id": "linkedin", "ref": "J2", "label": "LINKEDIN", "href": "https://linkedin.com/in/connectwithsuryanshmishra" },
     { "id": "linktree", "ref": "J3", "label": "LINKTREE", "href": "https://linktr.ee/mishrasuryansh" }
   ],

@@ -1,6 +1,6 @@
 <div align="center">
-<a href="https://suryanshmishra.vercel.app"><img src="./cards/board/hero.svg" width="100%" alt="Suryansh Mishra: contributions, GitHub rank, commits and stars"/></a>
-<a href="https://suryanshmishra.vercel.app"><img src="./cards/board/jack-portfolio.svg" width="17.5%" alt="Portfolio"/></a>
+<a href="https://suryanshmishra.com/"><img src="./cards/board/hero.svg" width="100%" alt="Suryansh Mishra: contributions, GitHub rank, commits and stars"/></a>
+<a href="https://suryanshmishra.com/"><img src="./cards/board/jack-portfolio.svg" width="17.5%" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/connectwithsuryanshmishra"><img src="./cards/board/jack-linkedin.svg" width="17.5%" alt="Linkedin"/></a>
 <a href="https://linktr.ee/mishrasuryansh"><img src="./cards/board/jack-linktree.svg" width="17.5%" alt="Linktree"/></a>
 <br><br>
